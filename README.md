@@ -1,4 +1,4 @@
-# Courbes de croissance bactérienne
+حكم# Courbes de croissance bactérienne
 
 ## Objectif
 Analyser les courbes de croissance bactérienne à partir des données brutes enregistrées dans `data/raw/croissance.csv`.
@@ -11,4 +11,7 @@ Chaimaa Derbal et Mahamedi jihane.
 
 ## Licence
 Licence MIT.
+## Méthode
+Le taux de croissance est calculé sur la phase exponentielle.
+
 
